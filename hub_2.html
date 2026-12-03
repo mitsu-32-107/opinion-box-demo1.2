@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学友会 意見箱システム（デモ公開用）</title>
+  <style>
+    :root {
+      --student: #0068B7;
+      --admin: #177E60;
+      --staff: #363C70;
+      --bg: #f8fafc;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: #1e293b;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 500px;
+      width: 90%;
+      background: #ffffff;
+      padding: 30px 20px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    h1 {
+      font-size: 1.4rem;
+      color: #0f172a;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    p.desc {
+      font-size: 0.9rem;
+      color: #64748b;
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .safe-notice {
+      background-color: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 4px solid #0284c7;
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      text-align: left;
+      font-size: 0.85rem;
+      color: #0369a1;
+      line-height: 1.5;
+    }
+
+    .safe-notice strong {
+      color: #075985;
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+    }
+
+    .data-notice {
+      background-color: #fefce8;
+      border: 1px solid #fde047;
+      border-left: 4px solid #ca8a04;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      text-align: left;
+      font-size: 0.85rem;
+      color: #854d0e;
+      line-height: 1.5;
+    }
+
+    .data-notice strong {
+      color: #713f12;
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.9rem;
+    }
+
+    .link-card {
+      display: block;
+      text-decoration: none;
+      padding: 16px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+      color: white;
+      font-weight: bold;
+      font-size: 1.1rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .link-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .link-card span {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: normal;
+      margin-top: 4px;
+      opacity: 0.9;
+    }
+
+    .btn-student {
+      background-color: var(--student);
+    }
+
+    .btn-admin {
+      background-color: var(--admin);
+    }
+
+    .btn-staff {
+      background-color: var(--staff);
+    }
+
+    .demo-info {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 16px;
+      border-radius: 8px;
+      margin-top: 8px;
+      text-align: left;
+      font-size: 0.85rem;
+      color: #475569;
+    }
+
+    .demo-info strong {
+      color: #334155;
+    }
+
+    .demo-info ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    .demo-info li {
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>意見箱システム デモポータル</h1>
+    <p class="desc">
+      本日はご覧いただきありがとうございます。<br>
+      以下のボタンから、各権限の画面を自由に体験できます。
+    </p>
+
+    <div class="safe-notice">
+      <strong>☁️ クラウド（スプレッドシート）リアルタイム連携中</strong>
+      このデモはGoogleスプレッドシートとリアルタイムに連動しています。<br>
+      学生画面から投稿した意見や、管理・教職員画面で行った回答・公開操作はすべて実際のデータベースに反映されます。テスト投稿も歓迎ですので、ぜひ一連の流れをお試しください！
+    </div>
+
+    <div class="data-notice">
+      <strong>📊 このハブおよび各画面でのデータ収集について</strong>
+      本デモポータル（ハブ）および各画面では、動作検証や利用状況の把握を目的として、画面遷移・操作内容・投稿／更新データなどの情報を収集・記録しています。個人情報や機密性の高い内容は入力しないようご注意ください。
+    </div>
+
+    <a href="index_2.html" class="link-card btn-student">
+      👤 学生用ポータル
+      <span>意見の投稿・公開された回答の閲覧</span>
+    </a>
+
+    <a href="admin_2.html" class="link-card btn-admin">
+      🛡 厚生部 管理ダッシュボード
+      <span>全意見の集約・ステータス管理・公開設定</span>
+    </a>
+
+    <a href="staff_2.html" class="link-card btn-staff">
+      🏢 教職員用 回答ダッシュボード
+      <span>大学側へ割り振られた意見への回答作成</span>
+    </a>
+
+    <div class="demo-info">
+      <strong>🔒 管理画面用 PINコード</strong>
+      <ul>
+        <li>厚生部長 権限PIN： <strong>1234</strong></li>
+        <li>執行委員会幹部 権限PIN： <strong>5678</strong></li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+
+</html>
